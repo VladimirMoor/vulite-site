@@ -50,5 +50,16 @@ li { margin-bottom: 6px; }
 a { color: var(--accent); }
 .muted { color: var(--muted); font-size: 15px; }
 footer { color: var(--muted); font-size: 14px; margin-top: 32px; }
+.store { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: -8px 0 28px; }
+.store a {
+  background: var(--accent);
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.store a:hover { filter: brightness(1.1); }
+@media (prefers-color-scheme: dark) { .store a { color: #15171e; } }
 /* With JavaScript only the reader's language is shown; without it both are. */
 .js [lang]:not(html).hidden { display: none; }
